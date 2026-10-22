@@ -45,3 +45,9 @@ This entry records preparation. Publishing and any later edits should retain the
 ## Future entries
 
 Use the [maintenance change-note fields](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki/Maintaining-the-Wiki#suggested-change-note). Include changed pages, reason, evidence actually checked, review limits and the next trigger. Remove sensitive material appropriately rather than preserving it solely for a public log.
+
+## Publication verified: 23 October 2026
+
+Published 14 substantive pages plus `_Sidebar.md` and `_Footer.md` to this project's separate GitHub Wiki. Git push succeeded; the rendered Home, page count and custom sidebar were checked. Internal wiki links were checked against the publication set. Source commit: `d11b40b5722ab68fe22e19c74b7e09a5261caceb`. See [wiki history](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki/Home/_history).
+
+The original website repository and its deployment were not uploaded. The wiki's practices remain optional editorial material; source dates and local decision states remain unchanged.

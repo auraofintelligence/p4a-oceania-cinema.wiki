@@ -15,7 +15,7 @@ This page separates prepared wiki material, human decisions, publication and rea
 | Local approvals or adoptions recorded and checked | 0. |
 | Consultations, pilot sites or observed outcomes evidenced here | None recorded. |
 | Fresh legal, medical, election or regional-body source research | Not performed for this editorial wiki preparation. Existing research dates remain visible. |
-| Publication | Markdown prepared for the GitHub Wiki. Live publication must be recorded after it actually succeeds. |
+| Publication | 14 wiki pages plus sidebar/footer published on 23 October 2026. Git push succeeded and the rendered Home, page count and sidebar were checked. |
 | Existing website | No website revision is represented as published by this wiki. Earlier local website drafts remain unpublished. |
 
 ## Wiki framing and existing website wording
@@ -35,7 +35,7 @@ The two improvements live directly in this wiki as editable worksheets. They do 
 | JOB-OCN-05: Define one offline information task | Task, alternatives, upkeep and bounded test plan with permitted evidence. | OCN-TEC-01 to OCN-TEC-03 | Open; no operating network or performance claim. |
 | JOB-OCN-06: Bound one future proposal | Relevant source assumptions, locally selected horizon, evidence needs and review scope. | OCN-FUT-01, OCN-FUT-02 | Open. |
 | JOB-OCN-07: Confirm one useful project exchange | Proposed purpose, source, permission and acceptance evidence, with distinct identities retained. | OCN-FUT-03 | Documentation links present; no partnership claimed. |
-| JOB-OCN-08: Verify wiki publication and links | Published page URLs, actual date, checked navigation and any remaining errors; record website status separately. | OCN-NAV-03 | Draft preparation complete; live publication verification pending. |
+| JOB-OCN-08: Verify wiki publication and links | Published page URLs, actual date, checked navigation and any remaining errors; record website status separately. | OCN-NAV-03 | Wiki publication and structural navigation verified 23 October 2026; ongoing link/source review remains open. |
 
 Jobs are invitations to bounded work, not assignments to people or commitments by outside groups. [Agent Work](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki/Agent-Work) supplies a task card.
 
@@ -44,3 +44,9 @@ Jobs are invitations to bounded work, not assignments to people or commitments b
 Link the relevant question, produced work, evidence and actual decision. A completed document, reviewed proposal, published page and measured result are different milestones. Do not advance one because another is complete.
 
 Record material updates in the [Change Log](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki/Change-Log).
+
+## Wiki publication verified: 23 October 2026
+
+The 14-page [GitHub Wiki](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki) and its sidebar/footer were published separately from the website. The rendered Home and sidebar were inspected after publication. The publication source commit is `d11b40b5722ab68fe22e19c74b7e09a5261caceb`; [page history](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki/Home/_history) records wiki revisions. Internal wiki targets were checked against the complete Markdown set.
+
+No website source was pushed and no website deployment was performed. Editorial publication is not community approval, a fresh factual source review or a pilot result.
